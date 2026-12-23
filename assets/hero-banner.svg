@@ -39,8 +39,8 @@
   <text x="58" y="66" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">●  HI THERE, I'M SHI ZECHEN  /  @YD-LM</text>
   <text x="58" y="124" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">史泽宸</text>
   <text x="216" y="122" fill="#64748B" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400">|</text>
-  <text x="240" y="121" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="600">科技爱好者 · AI 应用 &amp; 交互式 Web 开发者</text>
-  <text x="58" y="164" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="15.5">华东交通大学物联网工程（2025–2029） · 习惯用 GitHub 记录构建、对照与迭代全过程</text>
+  <text x="240" y="121" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="600">爱折腾新技术的开发者 · AI 应用 &amp; 交互式 Web</text>
+  <text x="58" y="164" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="15.5">华东交通大学物联网工程（2025–2029） · 代码、文档与每一次迭代都留在 GitHub</text>
 
   <!-- Right Minimal Stats -->
   <g transform="translate(866, 56)">
