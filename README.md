@@ -15,9 +15,9 @@
 
 ### 关于我
 
-我是 **史泽宸**，**华东交通大学** 物联网工程本科在读（2025–2029），正在寻找 **AI Coding / AI 应用研发实习**（侧重客户端、Web 与智能体工程）。
+我是 **史泽宸**，**华东交通大学** 物联网工程本科在读（2025–2029），关注 AI 应用、Web 前端与三维交互，正在寻找相关研发实习。
 
-平时喜欢折腾新工具、研究好玩的开源项目，也习惯把写过的代码、踩过的坑和实验对照都整理在 GitHub 里——对我来说，做出**能亲手点开体验、思路也一眼能看懂**的作品最有成就感。
+平时主要使用 GitHub 管理代码、整理项目文档和记录改动过程，近期项目涉及智能体工作流、RAG 检索、Three.js 可视化与 ComfyUI 实测对照。
 
 ---
 
@@ -89,5 +89,5 @@
 ---
 
 <p align="center">
-  <sub>持续构建 · 持续记录 · 持续进化 · <a href="https://github.com/YD-LM/planning-station">浏览项目总规划工作台 ↗</a></sub>
+  <sub><a href="https://github.com/YD-LM/planning-station">项目总规划工作台 ↗</a> · <a href="https://github.com/YD-LM?tab=repositories">全部仓库 ↗</a></sub>
 </p>
